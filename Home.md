@@ -2,6 +2,7 @@
 ref) docs/docs/development/setup.md
 
 - Clone zmk
+
    clone zmk to "${HOME}/reposit/zmk
 
 - Initialize zmk within docker container for build
