@@ -1,18 +1,14 @@
 # Preparation
 ref) docs/docs/development/setup.md
 
-- Executing docker container
-   ```
-   $ cd .devcontainer/
-   $ do_zmk_container.sh
-   ```
-
 - Clone zmk
+   clone zmk to "${HOME}/reposit/zmk
 
-- Initialize zmk for build
+- Initialize zmk within docker container for build
    ```
-   $ west init -l app/
-   $ west update
+   $ cd .devcontainer
+   $ ./docker_zmk_cmd.sh "west init -l app"
+   $ ./docker_zmk_cmd.sh "west update"
    ```
 
 # Build
@@ -21,10 +17,9 @@ ref) docs/docs/development/build-flash.md
 - shield: corne
 
 ```
-$ cd app
+$ cd .devcontainer
 
-$ west build -d build/left -b nice_nano -- -DSHIELD=corne_left
-$ west build -d build/right -b nice_nano -- -DSHIELD=corne_right
+$ ./build_corne.sh
 ```
 
 # Keymap customization [TBD]
