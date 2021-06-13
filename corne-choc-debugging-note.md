@@ -27,7 +27,16 @@
 
     - 장치 등록 확인
 
-        os별로 terminal program을 사용해 serial port device가
+        os별로 terminal program을 사용해 serial port device가 추가된 것을 확인한다.
+
+        ex) linux, /dev/ttyACM0
+
+    - 로그 연결
+      
+        터미널 프로그램으로 serial port device를 열어 로그를 확인한다.
+
+        ex) sudo tio /dev/ttyACM0
+
 - key scan
     - 현상
 
@@ -36,3 +45,19 @@
     - 해결
 
         row2에 해당하는 nrf52840의 핀을 확인하고, 다시 솔더링 함.
+
+- Bluetooth device profile 제거
+
+    - 현상: 
+
+        nice nano는 5개까지 프로파일을 지원한다.
+
+        한번 연결됐던 프로파일을 이용해 페어링을 시도하면 아래 에러 메세지가 로깅된다.
+
+        err> zmk: Security failed: ...
+
+    - 해결
+
+        키맵에서 BT profile을 삭제하는 키를 확인해, 해당 프로파일을 삭제한다.
+
+
