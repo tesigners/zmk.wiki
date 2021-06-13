@@ -15,6 +15,19 @@
 
         연결이 불안하면 1초도 안되는 시간 내에 reset 된다.
 
+- USB logging
+    
+    debugging을 위해 log message를 USB로 출력하도록 함.
+
+    - build config
+  
+        app/prj.conf 에 다음 라인 추가해서 빌드한다,
+        
+        config zmk usb log=y
+
+    - 장치 등록 확인
+
+        os별로 terminal program을 사용해 serial port device가
 - key scan
     - 현상
 
