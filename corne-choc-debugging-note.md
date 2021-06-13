@@ -60,4 +60,16 @@
 
         키맵에서 BT profile을 삭제하는 키를 확인해, 해당 프로파일을 삭제한다.
 
+- 좌우 corne split 연결
+    - 현상
 
+        왼쪽 split이 메인 역할을 하고, 오른쪽 split이 왼쪽 split에 BLE로 붙어야 하는데,
+        오른쪽 split의 로그를 보면 security error가 보이면, 왼쪽 split과 연결이 되지 않는다.
+
+    - 해결
+
+        오른쪽 split의 BLE pairing profile에 이미 연결된 profile이 있기때문에 인증에러가 발생한다.
+
+        오른쪽 split에는 기본으로 BLE Clear key가 없으므로, 왼쪽 split 펌웨어를 올려 5개 profile 모두를 지워준다.
+
+        zmk clear image도 있다고 하는데, 로컬빌드에서는 만들어지는 것은 아닌것 같다.
