@@ -72,4 +72,4 @@
 
         오른쪽 split에는 기본으로 BLE Clear key가 없으므로, 왼쪽 split 펌웨어를 올려 5개 profile 모두를 지워준다.
 
-        zmk clear image도 있다고 하는데, 로컬빌드에서는 만들어지는 것은 아닌것 같다.
+        zmk clear image도 있다고 하는데 (https://github.com/tesigners/zmk/blob/tesigners-zmk/docs/docs/troubleshooting.md#split-keyboard-halves-unable-to-pair), 로컬빌드에서는 만들어지는 것은 아닌것 같다.
