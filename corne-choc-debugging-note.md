@@ -23,7 +23,7 @@
   
         app/prj.conf 에 다음 라인 추가해서 빌드한다,
         
-        config zmk usb log=y
+        CONFIG_ZMK_USB_LOGGING=y
 
     - 장치 등록 확인
 
