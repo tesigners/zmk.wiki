@@ -76,4 +76,6 @@
 
         오른쪽 split의 키맵에서 BLE Clear 를 매핑하는 방법도 있겠으나, 다시 키맵을 원복해야하므로 추천하지는 않는다.
 
-- 오른쪽 split
+- 오른쪽 split의 EXT_POWER, RGB control 
+
+    - 
