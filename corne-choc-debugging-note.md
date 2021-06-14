@@ -75,3 +75,5 @@
         zmk clear image도 있다고 하는데 (https://github.com/tesigners/zmk/blob/tesigners-zmk/docs/docs/troubleshooting.md#split-keyboard-halves-unable-to-pair), 로컬빌드에서는 만들어지는 것은 아닌것 같다.
 
         오른쪽 split의 키맵에서 BLE Clear 를 매핑하는 방법도 있겠으나, 다시 키맵을 원복해야하므로 추천하지는 않는다.
+
+- 오른쪽 split
