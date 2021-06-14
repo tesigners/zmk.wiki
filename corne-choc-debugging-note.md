@@ -78,4 +78,10 @@
 
 - 오른쪽 split의 EXT_POWER, RGB control 
 
-    - 
+    - 현상
+
+        key map에 ext_power toggle, rgb_ug toggle을 정의한 후 해당 기능을 사용하면
+
+        왼쪽 split만 해당 기능이 동작한다. 오른쪽 split은 전혀 동작하지 않는다.
+
+        오른쪽 키맵에도 추가해봤지만, 여전히 동작하지 않는다.
