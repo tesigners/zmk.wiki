@@ -85,3 +85,11 @@
         왼쪽 split만 해당 기능이 동작한다. 오른쪽 split은 전혀 동작하지 않는다.
 
         오른쪽 키맵에도 추가해봤지만, 여전히 동작하지 않는다.
+
+    - 중간 결론 (2021.06.15)
+
+        behavior event는 central device인 left split으로만 간다. 
+
+        그 이벤트 핸들러에서는 자신의 ext_power control api만 호출하고 있다.
+
+        right split이 이 event를 bluetooth로 받아야만 해당 동작을 수행할 수 있는데, 이 이벤트가 전달되는 것으로 보이지 않는다.
