@@ -76,6 +76,12 @@
 
         오른쪽 split의 키맵에서 BLE Clear 를 매핑하는 방법도 있겠으나, 다시 키맵을 원복해야하므로 추천하지는 않는다.
 
+    - 해결2
+        
+        위의 방법뿐만 아니라 settings-reset image로도 BLE security 문제가 해결되지 않을 수가 있다.
+
+        이 때는 JLink를 이용해 internal flash를 지우고, bootloader부터 다시 flash해야한다.
+
 - 오른쪽 split의 EXT_POWER, RGB control 
 
     - 현상
